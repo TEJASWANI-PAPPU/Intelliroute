@@ -1,12 +1,13 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 
-import Home from "./pages/Home";
-import Login from "./pages/Login";
-import Register from "./pages/Register";
-import Navigation from "./pages/Navigation";
-import Dashboard from "./pages/Dashboard";
-import History from "./pages/History";
+import Home from "./pages/home";
+import Login from "./pages/login";
+import Register from "./pages/register";
+import Navigation from "./pages/navigation";
+import Dashboard from "./pages/dashboard";
+import History from "./pages/history";
+import Favorites from "./pages/favorite";
 
 function App() {
   return (
@@ -20,6 +21,8 @@ function App() {
         <Route path="/navigation" element={<Navigation />} />
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/history" element={<History />} />
+        <Route path="/favorites" element={<Favorites />}
+/>
       </Routes>
     </BrowserRouter>
   );
